@@ -1,79 +1,14 @@
 {
-  "products_read": 1132,
-  "variations_read": 181,
-  "rows_in_feed": 1137,
+  "products_read": 1125,
+  "variations_read": 274,
+  "rows_in_feed": 1177,
   "rows_with_price_zero": 0,
   "rows_without_image": 0,
   "skipped": {
-    "цена 0 или липсва": 131
+    "цена 0 или липсва": 136,
+    "не е в наличност": 13
   },
   "skipped_price_zero_list": [
-    {
-      "id": 10087,
-      "name": "Подматрачна рамка РосМари Практик Black Charm – Опция Р",
-      "type": "variation",
-      "parent": 10079,
-      "raw_prices": {
-        "price": "0",
-        "regular_price": "0"
-      },
-      "link": "https://mebeliivko.bg/produkt/%d0%bf%d0%be%d0%b4%d0%bc%d0%b0%d1%82%d1%80%d0%b0%d1%87%d0%bd%d0%b0-%d1%80%d0%b0%d0%bc%d0%ba%d0%b0-%d1%80%d0%be%d1%81%d0%bc%d0%b0%d1%80%d0%b8-%d0%bf%d1%80%d0%b0%d0%ba%d1%82%d0%b8%d0%ba-black-charm/"
-    },
-    {
-      "id": 10086,
-      "name": "Подматрачна рамка РосМари Практик Black Charm – Опция Р",
-      "type": "variation",
-      "parent": 10079,
-      "raw_prices": {
-        "price": "0",
-        "regular_price": "0"
-      },
-      "link": "https://mebeliivko.bg/produkt/%d0%bf%d0%be%d0%b4%d0%bc%d0%b0%d1%82%d1%80%d0%b0%d1%87%d0%bd%d0%b0-%d1%80%d0%b0%d0%bc%d0%ba%d0%b0-%d1%80%d0%be%d1%81%d0%bc%d0%b0%d1%80%d0%b8-%d0%bf%d1%80%d0%b0%d0%ba%d1%82%d0%b8%d0%ba-black-charm/"
-    },
-    {
-      "id": 10085,
-      "name": "Подматрачна рамка РосМари Практик Black Charm – Опция Р",
-      "type": "variation",
-      "parent": 10079,
-      "raw_prices": {
-        "price": "0",
-        "regular_price": "0"
-      },
-      "link": "https://mebeliivko.bg/produkt/%d0%bf%d0%be%d0%b4%d0%bc%d0%b0%d1%82%d1%80%d0%b0%d1%87%d0%bd%d0%b0-%d1%80%d0%b0%d0%bc%d0%ba%d0%b0-%d1%80%d0%be%d1%81%d0%bc%d0%b0%d1%80%d0%b8-%d0%bf%d1%80%d0%b0%d0%ba%d1%82%d0%b8%d0%ba-black-charm/"
-    },
-    {
-      "id": 10084,
-      "name": "Подматрачна рамка РосМари Практик Black Charm – Опция Р",
-      "type": "variation",
-      "parent": 10079,
-      "raw_prices": {
-        "price": "0",
-        "regular_price": "0"
-      },
-      "link": "https://mebeliivko.bg/produkt/%d0%bf%d0%be%d0%b4%d0%bc%d0%b0%d1%82%d1%80%d0%b0%d1%87%d0%bd%d0%b0-%d1%80%d0%b0%d0%bc%d0%ba%d0%b0-%d1%80%d0%be%d1%81%d0%bc%d0%b0%d1%80%d0%b8-%d0%bf%d1%80%d0%b0%d0%ba%d1%82%d0%b8%d0%ba-black-charm/"
-    },
-    {
-      "id": 10083,
-      "name": "Подматрачна рамка РосМари Практик Black Charm – Опция Р",
-      "type": "variation",
-      "parent": 10079,
-      "raw_prices": {
-        "price": "0",
-        "regular_price": "0"
-      },
-      "link": "https://mebeliivko.bg/produkt/%d0%bf%d0%be%d0%b4%d0%bc%d0%b0%d1%82%d1%80%d0%b0%d1%87%d0%bd%d0%b0-%d1%80%d0%b0%d0%bc%d0%ba%d0%b0-%d1%80%d0%be%d1%81%d0%bc%d0%b0%d1%80%d0%b8-%d0%bf%d1%80%d0%b0%d0%ba%d1%82%d0%b8%d0%ba-black-charm/"
-    },
-    {
-      "id": 10082,
-      "name": "Подматрачна рамка РосМари Практик Black Charm – Опция Р",
-      "type": "variation",
-      "parent": 10079,
-      "raw_prices": {
-        "price": "0",
-        "regular_price": "0"
-      },
-      "link": "https://mebeliivko.bg/produkt/%d0%bf%d0%be%d0%b4%d0%bc%d0%b0%d1%82%d1%80%d0%b0%d1%87%d0%bd%d0%b0-%d1%80%d0%b0%d0%bc%d0%ba%d0%b0-%d1%80%d0%be%d1%81%d0%bc%d0%b0%d1%80%d0%b8-%d0%bf%d1%80%d0%b0%d0%ba%d1%82%d0%b8%d0%ba-black-charm/"
-    },
     {
       "id": 10123,
       "name": "Бебешки матрак Koko baby",
@@ -304,6 +239,17 @@
         "regular_price": "0"
       },
       "link": "https://mebeliivko.bg/produkt/portmanto-kompanit-angelina/"
+    },
+    {
+      "id": 7069,
+      "name": "Ъглов диван Родос",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/aglov-divan-rodos/"
     },
     {
       "id": 7016,
@@ -581,6 +527,17 @@
       "link": "https://mebeliivko.bg/produkt/etazherka-adore-ktp-150-ss-1/"
     },
     {
+      "id": 4732,
+      "name": "Легло от масив НЕЛИ + ПОДАРЪК двулицев матрак",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/leglo-ot-masiv-neli-podarak-dvulitsev-m/"
+    },
+    {
       "id": 4086,
       "name": "Двуетажно легло Компанит Бриз (дъб крафт златен)",
       "type": "simple",
@@ -636,6 +593,17 @@
       "link": "https://mebeliivko.bg/produkt/tv-shkaf-kompanit-karat-2-dab-kraft-zlat/"
     },
     {
+      "id": 3894,
+      "name": "Подматрачна рамка Comfo",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/podmatrachna-ramka-comfo/"
+    },
+    {
       "id": 3777,
       "name": "Шкаф за обувки Адоре ADR-322-SS-1 (сонома)",
       "type": "simple",
@@ -678,6 +646,28 @@
         "regular_price": "0"
       },
       "link": "https://mebeliivko.bg/produkt/tv-shkaf-kompanit-ms-tv-4-mdf/"
+    },
+    {
+      "id": 3096,
+      "name": "Ратанов комплект Бахама",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/ratanov-komplekt-bahama/"
+    },
+    {
+      "id": 3002,
+      "name": "Спален комплект Виктория 3",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/spalen-komplekt-viktoriya-3/"
     },
     {
       "id": 2672,
@@ -801,6 +791,17 @@
       "link": "https://mebeliivko.bg/produkt/modulna-sektsiya-kompanit-mg-3/"
     },
     {
+      "id": 1988,
+      "name": "Табуретка Либерта",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/taburetka-liberta/"
+    },
+    {
       "id": 1844,
       "name": "Диван KLARK",
       "type": "simple",
@@ -821,6 +822,17 @@
         "regular_price": "0"
       },
       "link": "https://mebeliivko.bg/produkt/trapezen-stol-410/"
+    },
+    {
+      "id": 1643,
+      "name": "Тапициран трапезен стол 354",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/tapitsiran-trapezen-stol-354/"
     },
     {
       "id": 1641,
@@ -878,6 +890,39 @@
       "link": "https://mebeliivko.bg/produkt/trapezna-masa-kompanit-knizhka-3/"
     },
     {
+      "id": 1521,
+      "name": "Трапезна маса 205 (byifc V-01) + 6 стола",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/trapezna-masa-205-byifc-v-01-6-stola/"
+    },
+    {
+      "id": 1516,
+      "name": "Трапезна маса 206 (byifc V-27) + 4 стола",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/trapezna-masa-206-byifc-v-27-4-stola/"
+    },
+    {
+      "id": 1513,
+      "name": "Трапезен комплект &#8211; маса с 6 стола КАФЯВИ ЦВЕТЯ",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/trapezen-komplekt-masa-s-6-stola-kafyav/"
+    },
+    {
       "id": 1510,
       "name": "Трапезен комплект ZEN 26 (White/Chrome)",
       "type": "simple",
@@ -931,6 +976,17 @@
         "regular_price": "0"
       },
       "link": "https://mebeliivko.bg/produkt/trapezen-komplekt-roma-20-white/"
+    },
+    {
+      "id": 1470,
+      "name": "Трапезен комплект ARIS 25",
+      "type": "simple",
+      "parent": null,
+      "raw_prices": {
+        "price": "0",
+        "regular_price": "0"
+      },
+      "link": "https://mebeliivko.bg/produkt/trapezen-komplekt-aris-25/"
     },
     {
       "id": 1468,
